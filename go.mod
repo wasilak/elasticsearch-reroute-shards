@@ -10,7 +10,7 @@ require (
 	github.com/montanaflynn/stats v0.15.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	golang.org/x/exp v0.0.0-20261216152054-b7a3c825e62f
+	golang.org/x/exp v0.0.0-20261217223541-e6460879a3b2
 )
 
 require (
